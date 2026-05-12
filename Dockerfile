@@ -1,6 +1,5 @@
 FROM node:20-slim
 
-# Install Chromium and timezone dependencies
 RUN apt-get update && apt-get install -y \
     chromium \
     fonts-ipafont-gothic \
